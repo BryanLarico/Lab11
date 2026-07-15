@@ -1,0 +1,144 @@
+﻿id_venta,fecha,sucursal,id_cliente,nombre_cliente,producto,categoria,cantidad,precio_unitario,total
+V-0012,2025-03-28,Arequipa,CLI-0013,Miguel Sanchez,Teclado Mecanico RGB,Tecnologia,3,263.33,789.99
+V-0007,2025-05-23,Arequipa,CLI-0005,Luis Torres,Monitor Samsung 24,Tecnologia,2,0.0,830.18
+V-0001,2025-04-13,Arequipa,CLI-0003,Jose Ramirez,Audifonos Bluetooth Sony,Tecnologia,4,491.36,1965.44
+V-0019,2025-03-03,Arequipa,CLI-0014,,Teclado Mecanico RGB,Tecnologia,2,1325.09,2650.18
+V-0042,2025-02-08,Arequipa,CLI-0001,Carlos Mendoza,Laptop HP 15,Tecnologia,2,1476.31,2952.62
+V-0013,2025-04-25,Arequipa,CLI-0009,Jorge Chavez,Silla Ergonomica Oficina,Muebles,5,39.26,196.3
+V-0023,2025-04-29,Arequipa,CLI-0006,Rosa Castillo,Audifonos Bluetooth Sony,Tecnologia,2,353.81,707.62
+V-0030,2025-05-29,Arequipa,CLI-0004,Ana Gutierrez,Audifonos Bluetooth Sony,Tecnologia,1,1070.46,1070.46
+V-0024,2025-06-19,Arequipa,CLI-0004,Ana Gutierrez,Silla Ergonomica Oficina,Muebles,3,435.94,1307.82
+V-0018,2025-05-25,Arequipa,CLI-0015,Fernando Cruz,Silla Ergonomica Oficina,Muebles,5,1130.48,5652.4
+V-0002,2025-01-20,Arequipa,CLI-0001,Carlos Mendoza,Escritorio de Madera,Muebles,5,1497.72,7488.6
+V-0020,2025-01-08,Arequipa,CLI-0003,Jose Ramirez,Impresora Multifuncional Epson,Tecnologia,4,1208.3,4833.2
+V-0014,2025-01-21,Arequipa,CLI-0015,Fernando Cruz,Teclado Mecanico RGB,Tecnologia,5,78.14,390.7
+V-0006,2025-07-01,Arequipa,CLI-0005,Luis Torres,Cable HDMI 2 Metros,Accesorios,5,36.54,182.7
+V-0005,2025-04-06,Arequipa,CLI-0005,Luis Torres,Teclado Mecanico RGB,Tecnologia,4,1254.77,5019.08
+V-0022,2025-01-11,Arequipa,CLI-0014,Valeria Leon,Escritorio de Madera,Muebles,2,319.37,638.74
+V-0010,2025-03-10,Arequipa,CLI-0009,Jorge Chavez,Escritorio de Madera,Muebles,3,1360.37,4081.11
+V-0003,2025-01-27,Arequipa,CLI-0002,Maria Fernandez,Mochila Para Laptop,Accesorios,2,771.18,1542.36
+V-0015,2025-04-06,Arequipa,CLI-0010,Diana Paredes,Mochila Para Laptop,Accesorios,2,658.94,1317.88
+V-0026,2025-04-14,Arequipa,CLI-0011,Roberto Quispe,Mochila Para Laptop,Accesorios,3,1410.37,4231.11
+V-0032,2025-01-19,Arequipa,CLI-0011,Roberto Quispe,Impresora Multifuncional Epson,Tecnologia,5,488.03,2440.15
+V-0041,2025-03-03,Arequipa,CLI-0011,Roberto Quispe,Audifonos Bluetooth Sony,Tecnologia,2,0.0,2429.36
+V-0045,2025-03-05,Arequipa,CLI-0003,Jose Ramirez,Laptop HP 15,Tecnologia,1,1173.17,1173.17
+V-0017,2025-02-24,Arequipa,CLI-0011,Roberto Quispe,Mouse Inalambrico Logitech,Tecnologia,1,546.68,546.68
+V-0043,2025-06-07,Arequipa,CLI-0014,Valeria Leon,Monitor Samsung 24,Tecnologia,4,636.3,2545.2
+V-0037,2025-02-24,Arequipa,CLI-0007,Pedro Vasquez,Cable HDMI 2 Metros,Accesorios,5,990.69,4953.45
+V-0040,2025-06-13,Arequipa,CLI-0010,Diana Paredes,Impresora Multifuncional Epson,Tecnologia,1,1232.17,1232.17
+V-0027,2025-01-31,Arequipa,CLI-0015,Fernando Cruz,Audifonos Bluetooth Sony,Tecnologia,2,881.37,1762.74
+V-0025,2025-01-19,Arequipa,CLI-0013,Miguel Sanchez,Audifonos Bluetooth Sony,Tecnologia,1,971.19,2913.57
+V-0044,2025-06-12,Arequipa,CLI-0010,Diana Paredes,Mouse Inalambrico Logitech,Tecnologia,4,754.21,3016.84
+V-0035,2025-02-20,Arequipa,CLI-0007,Pedro Vasquez,Silla Ergonomica Oficina,Muebles,2,932.88,1865.76
+V-0031,2025-01-02,Arequipa,CLI-0009,Jorge Chavez,Mochila Para Laptop,Accesorios,2,562.23,1124.46
+V-0011,2025-01-15,Arequipa,CLI-0002,Maria Fernandez,Silla Ergonomica Oficina,Muebles,3,90.03,270.09
+V-0038,2025-05-01,Arequipa,CLI-0008,Carmen Rojas,Escritorio de Madera,Muebles,2,778.98,1557.96
+V-0028,2025-03-10,Arequipa,CLI-0001,Carlos Mendoza,Monitor Samsung 24,Tecnologia,5,665.98,3329.9
+V-0033,2025-02-02,Arequipa,CLI-0012,Sofia Huaman,Audifonos Bluetooth Sony,Tecnologia,5,481.19,2405.95
+V-0029,2025-03-23,Arequipa,CLI-0007,Pedro Vasquez,Cable HDMI 2 Metros,Accesorios,5,0.0,977.9
+V-0021,2025-03-06,Arequipa,CLI-0005,Luis Torres,Teclado Mecanico RGB,Tecnologia,1,589.25,589.25
+V-0039,2025-02-14,Arequipa,CLI-0011,Roberto Quispe,Monitor Samsung 24,Tecnologia,3,785.29,2355.87
+V-0034,2025-04-16,Arequipa,CLI-0006,Rosa Castillo,Silla Ergonomica Oficina,Muebles,3,842.76,2528.28
+V-0009,2025-06-05,Arequipa,CLI-0004,Ana Gutierrez,Impresora Multifuncional Epson,Tecnologia,2,1039.06,2078.12
+V-0008,2025-01-29,Arequipa,CLI-0012,Sofia Huaman,Mochila Para Laptop,Accesorios,2,426.71,853.42
+V-0016,2025-01-12,Arequipa,CLI-0005,Luis Torres,Impresora Multifuncional Epson,Tecnologia,1,1350.91,1350.91
+V-0036,2025-03-20,Arequipa,CLI-0007,Pedro Vasquez,Mochila Para Laptop,Accesorios,1,473.22,473.22
+V-0004,2025-02-04,Arequipa,CLI-0015,Fernando Cruz,Impresora Multifuncional Epson,Tecnologia,1,1321.92,1321.92
+V-0045,2025-05-28,Cusco,CLI-0005,Luis Torres,Escritorio de Madera,Muebles,4,674.69,2698.76
+V-0019,2025-06-11,Cusco,CLI-0004,Ana Gutierrez,Monitor Samsung 24,Tecnologia,3,1279.18,3837.54
+V-0009,2025-04-09,Cusco,CLI-0006,Rosa Castillo,Mouse Inalambrico Logitech,Tecnologia,4,507.1,2028.4
+V-0042,2025-02-16,Cusco,CLI-0005,,Laptop HP 15,Tecnologia,5,211.71,1058.55
+V-0022,2025-06-16,Cusco,CLI-0006,Rosa Castillo,Laptop HP 15,Tecnologia,4,1237.94,4951.76
+V-0012,2025-04-01,Cusco,CLI-0004,Ana Gutierrez,Monitor Samsung 24,Tecnologia,1,1137.49,1137.49
+V-0027,2025-01-24,Cusco,CLI-0005,Luis Torres,Escritorio de Madera,Muebles,2,1131.95,2263.9
+V-0043,2025-01-13,Cusco,CLI-0001,Carlos Mendoza,Mochila Para Laptop,Accesorios,3,1053.69,3161.07
+V-0013,2025-03-06,Cusco,CLI-0004,Ana Gutierrez,Laptop HP 15,Tecnologia,5,249.76,1248.8
+V-0035,2025-03-05,Cusco,CLI-0005,Luis Torres,Cable HDMI 2 Metros,Accesorios,3,723.06,2169.18
+V-0026,2025-06-02,Cusco,CLI-0005,Luis Torres,Impresora Multifuncional Epson,Tecnologia,2,1250.33,2500.66
+V-0005,2025-06-22,Cusco,CLI-0011,Roberto Quispe,Silla Ergonomica Oficina,Muebles,2,1264.75,2529.5
+V-0036,2025-05-17,Cusco,CLI-0006,Rosa Castillo,Silla Ergonomica Oficina,Muebles,5,512.92,2564.6
+V-0033,2025-03-04,Cusco,CLI-0012,Sofia Huaman,Escritorio de Madera,Muebles,4,686.06,2744.24
+V-0024,2025-04-23,Cusco,CLI-0003,Jose Ramirez,Mochila Para Laptop,Accesorios,3,933.47,2800.41
+V-0047,2025-01-18,Cusco,CLI-0007,Pedro Vasquez,Escritorio de Madera,Muebles,1,876.11,876.11
+V-0030,2025-03-09,Cusco,CLI-0006,Rosa Castillo,Audifonos Bluetooth Sony,Tecnologia,5,1059.25,5296.25
+V-0021,2025-03-31,Cusco,CLI-0009,Jorge Chavez,Silla Ergonomica Oficina,Muebles,3,126.71,380.13
+V-0008,2025-02-05,Cusco,CLI-0014,Valeria Leon,Escritorio de Madera,Muebles,2,99.17,198.34
+V-0002,2025-04-11,Cusco,CLI-0014,Valeria Leon,Silla Ergonomica Oficina,Muebles,5,1127.59,5637.95
+V-0010,2025-04-09,Cusco,CLI-0005,Luis Torres,Silla Ergonomica Oficina,Muebles,3,1256.49,3769.47
+V-0032,2025-01-23,Cusco,CLI-0004,Ana Gutierrez,Silla Ergonomica Oficina,Muebles,4,843.88,3375.52
+V-0041,2025-01-27,Cusco,CLI-0014,Valeria Leon,Mouse Inalambrico Logitech,Tecnologia,3,360.54,1081.62
+V-0023,2025-01-29,Cusco,CLI-0007,Pedro Vasquez,Impresora Multifuncional Epson,Tecnologia,4,1068.28,4273.12
+V-0006,2025-02-03,Cusco,CLI-0010,Diana Paredes,Mochila Para Laptop,Accesorios,1,1362.72,1362.72
+V-0001,2025-04-09,Cusco,CLI-0008,Carmen Rojas,Laptop HP 15,Tecnologia,3,465.45,1396.35
+V-0031,2025-03-13,Cusco,CLI-0009,Jorge Chavez,Laptop HP 15,Tecnologia,5,1423.39,7116.95
+V-0003,2025-05-21,Cusco,CLI-0013,Miguel Sanchez,Cable HDMI 2 Metros,Accesorios,2,745.14,1490.28
+V-0018,2025-04-08,Cusco,CLI-0007,Pedro Vasquez,Mouse Inalambrico Logitech,Tecnologia,1,898.34,898.34
+V-0048,2025-06-26,Cusco,CLI-0001,Carlos Mendoza,Teclado Mecanico RGB,Tecnologia,2,1221.43,2442.86
+V-0016,2025-06-06,Cusco,CLI-0012,Sofia Huaman,Monitor Samsung 24,Tecnologia,2,1447.96,2895.92
+V-0011,2025-05-02,Cusco,CLI-0001,Carlos Mendoza,Mochila Para Laptop,Tecnologia,1,1499.86,1499.86
+V-0017,2025-01-29,Cusco,CLI-0010,Diana Paredes,Laptop HP 15,Tecnologia,3,874.3,2622.9
+V-0014,2025-02-03,Cusco,CLI-0008,Carmen Rojas,Monitor Samsung 24,Tecnologia,5,1422.94,7114.7
+V-0007,2025-06-02,Cusco,CLI-0010,Diana Paredes,Laptop HP 15,Tecnologia,1,973.06,973.06
+V-0004,2025-03-12,Cusco,CLI-0007,Pedro Vasquez,Escritorio de Madera,Muebles,1,0.0,598.56
+V-0037,2025-06-30,Cusco,CLI-0008,Carmen Rojas,Audifonos Bluetooth Sony,Tecnologia,3,395.82,1187.46
+V-0044,2025-02-03,Cusco,CLI-0011,Roberto Quispe,Escritorio de Madera,Muebles,1,1312.26,1312.26
+V-0028,2025-05-27,Cusco,CLI-0010,Diana Paredes,Silla Ergonomica Oficina,Muebles,3,67.33,201.99
+V-0038,2025-02-01,Cusco,CLI-0012,Sofia Huaman,Mouse Inalambrico Logitech,Tecnologia,3,201.34,604.02
+V-0020,2025-06-04,Cusco,CLI-0013,Miguel Sanchez,Monitor Samsung 24,Tecnologia,5,1179.39,5896.95
+V-0046,2025-02-18,Cusco,CLI-0001,Carlos Mendoza,Audifonos Bluetooth Sony,Tecnologia,4,193.28,773.12
+V-0029,2025-03-26,Cusco,CLI-0003,Jose Ramirez,Escritorio de Madera,Muebles,2,548.37,1096.74
+V-0025,2025-05-19,Cusco,CLI-0013,Miguel Sanchez,Escritorio de Madera,Muebles,4,667.47,2669.88
+V-0034,2025-01-06,Cusco,CLI-0002,Maria Fernandez,Audifonos Bluetooth Sony,Tecnologia,2,621.49,1242.98
+V-0015,2025-05-01,Cusco,CLI-0012,Sofia Huaman,Audifonos Bluetooth Sony,Tecnologia,3,272.49,817.47
+V-0040,2025-05-05,Cusco,CLI-0005,Luis Torres,Cable HDMI 2 Metros,Accesorios,5,905.27,4526.35
+V-0039,2025-05-19,Cusco,CLI-0013,Miguel Sanchez,Teclado Mecanico RGB,Tecnologia,2,344.17,688.34
+V-0037,2025-05-17,Lima,CLI-0014,Valeria Leon,Cable HDMI 2 Metros,Accesorios,4,1447.44,5789.76
+V-0020,2025-05-09,Lima,CLI-0007,Pedro Vasquez,Escritorio de Madera,Muebles,2,415.7,831.4
+V-0012,2025-01-19,Lima,CLI-0001,Carlos Mendoza,Mouse Inalambrico Logitech,Tecnologia,3,1478.2,4434.6
+V-0045,2025-05-28,Lima,CLI-0010,Diana Paredes,Escritorio de Madera,Muebles,2,1182.31,2364.62
+V-0005,2025-06-17,Lima,CLI-0012,Sofia Huaman,Mochila Para Laptop,Accesorios,4,350.15,1400.6
+V-0015,2025-02-24,Lima,CLI-0011,Roberto Quispe,Audifonos Bluetooth Sony,,1,923.47,923.47
+V-0008,2025-03-29,Lima,CLI-0002,Maria Fernandez,Monitor Samsung 24,Tecnologia,4,167.66,670.64
+V-0043,2025-01-10,Lima,CLI-0014,Valeria Leon,Impresora Multifuncional Epson,Tecnologia,1,783.38,783.38
+V-0023,2025-02-06,Lima,CLI-0009,Jorge Chavez,Escritorio de Madera,Accesorios,1,1139.78,1139.78
+V-0046,2025-04-16,Lima,CLI-0004,Ana Gutierrez,Monitor Samsung 24,Tecnologia,1,997.0,997.0
+V-0034,2025-03-04,Lima,CLI-0015,Fernando Cruz,Cable HDMI 2 Metros,Accesorios,1,151.34,151.34
+V-0003,2025-04-20,Lima,CLI-0001,Carlos Mendoza,Laptop HP 15,Tecnologia,1,347.49,347.49
+V-0021,2025-03-06,Lima,CLI-0012,Sofia Huaman,Mochila Para Laptop,Accesorios,5,412.54,2062.7
+V-0009,2025-03-31,Lima,CLI-0010,Diana Paredes,Audifonos Bluetooth Sony,Tecnologia,1,1101.35,1101.35
+V-0040,2025-04-27,Lima,CLI-0002,Maria Fernandez,Mouse Inalambrico Logitech,Tecnologia,2,119.44,238.88
+V-0044,2025-03-14,Lima,CLI-0011,Roberto Quispe,Escritorio de Madera,Muebles,2,820.37,1640.74
+V-0038,2025-05-20,Lima,CLI-0013,Miguel Sanchez,Mouse Inalambrico Logitech,Tecnologia,3,613.51,1840.53
+V-0050,2025-05-19,Lima,CLI-0008,Carmen Rojas,Teclado Mecanico RGB,Tecnologia,4,295.64,1182.56
+V-0007,2025-03-30,Lima,CLI-0005,Luis Torres,Teclado Mecanico RGB,Tecnologia,2,1436.89,2873.78
+V-0022,2025-05-31,Lima,CLI-0007,Pedro Vasquez,Cable HDMI 2 Metros,,4,558.94,2235.76
+V-0039,2025-06-22,Lima,CLI-0011,Roberto Quispe,Impresora Multifuncional Epson,Tecnologia,4,1351.93,5407.72
+V-0004,2025-05-11,Lima,CLI-0010,Diana Paredes,Laptop HP 15,Tecnologia,5,318.29,1591.45
+V-0048,2025-01-15,Lima,CLI-0011,Roberto Quispe,Monitor Samsung 24,Tecnologia,1,618.87,618.87
+V-0029,2025-03-10,Lima,CLI-0009,Jorge Chavez,Teclado Mecanico RGB,Tecnologia,5,1371.13,6855.65
+V-0018,2025-01-16,Lima,CLI-0004,Ana Gutierrez,Laptop HP 15,Tecnologia,3,616.72,1850.16
+V-0024,2025-01-30,Lima,CLI-0003,Jose Ramirez,Teclado Mecanico RGB,Tecnologia,4,904.7,3618.8
+V-0036,2025-02-03,Lima,CLI-0011,Roberto Quispe,Escritorio de Madera,Muebles,5,268.56,1342.8
+V-0002,2025-02-06,Lima,CLI-0012,Sofia Huaman,Monitor Samsung 24,Tecnologia,5,153.23,766.15
+V-0033,2025-01-06,Lima,CLI-0002,Maria Fernandez,Impresora Multifuncional Epson,Tecnologia,3,378.19,1134.57
+V-0013,2025-03-02,Lima,CLI-0014,Valeria Leon,Monitor Samsung 24,Tecnologia,4,435.01,1740.04
+V-0010,2025-05-19,Lima,CLI-0002,Maria Fernandez,Silla Ergonomica Oficina,Muebles,1,839.26,839.26
+V-0047,2025-04-02,Lima,CLI-0007,Pedro Vasquez,Silla Ergonomica Oficina,Muebles,4,1299.16,5196.64
+V-0028,2025-04-23,Lima,CLI-0003,Jose Ramirez,Escritorio de Madera,Muebles,1,1431.88,1431.88
+V-0019,2025-01-18,Lima,CLI-0004,Ana Gutierrez,Cable HDMI 2 Metros,Accesorios,3,338.62,1015.86
+V-0030,2025-06-11,Lima,CLI-0005,Luis Torres,Mochila Para Laptop,Accesorios,1,318.39,1591.95
+V-0017,2025-03-12,Lima,CLI-0015,Fernando Cruz,Mochila Para Laptop,Accesorios,2,1034.81,2069.62
+V-0041,2025-01-07,Lima,CLI-0010,Diana Paredes,Mochila Para Laptop,Accesorios,2,892.95,1785.9
+V-0025,2025-04-10,Lima,CLI-0007,Pedro Vasquez,Cable HDMI 2 Metros,Accesorios,4,805.44,3221.76
+V-0016,2025-02-14,Lima,CLI-0009,Jorge Chavez,Mouse Inalambrico Logitech,Tecnologia,2,706.83,1413.66
+V-0026,2025-05-23,Lima,CLI-0014,Valeria Leon,Laptop HP 15,Tecnologia,1,1030.52,1030.52
+V-0014,2025-06-13,Lima,CLI-0014,Valeria Leon,Impresora Multifuncional Epson,Tecnologia,2,571.02,1142.04
+V-0031,2025-04-07,Lima,CLI-0013,Miguel Sanchez,Teclado Mecanico RGB,,5,1431.41,7157.05
+V-0032,2025-05-17,Lima,CLI-0015,Fernando Cruz,Laptop HP 15,Tecnologia,5,503.13,2515.65
+V-0027,2025-05-19,Lima,CLI-0013,Miguel Sanchez,Audifonos Bluetooth Sony,Tecnologia,3,189.54,568.62
+V-0011,2025-06-11,Lima,CLI-0010,Diana Paredes,Impresora Multifuncional Epson,Tecnologia,5,308.63,1543.15
+V-0049,2025-03-29,Lima,CLI-0013,Miguel Sanchez,Monitor Samsung 24,Tecnologia,2,307.6,615.2
+V-0006,2025-06-01,Lima,CLI-0005,Luis Torres,Laptop HP 15,Tecnologia,2,1054.76,2109.52
+V-0001,2025-06-14,Lima,CLI-0002,Maria Fernandez,Laptop HP 15,Tecnologia,3,386.22,1158.66
+V-0035,2025-05-06,Lima,CLI-0014,Valeria Leon,Monitor Samsung 24,Tecnologia,5,1154.61,5773.05
+V-0042,2025-01-03,Lima,CLI-0002,Maria Fernandez,Laptop HP 15,Tecnologia,2,124.42,248.84
